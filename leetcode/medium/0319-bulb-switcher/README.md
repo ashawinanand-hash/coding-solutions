@@ -52,8 +52,8 @@ Output: 1
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 7.9 MB  
-**Submitted:** 2026-12-24T19:27:03.751Z  
+**Memory:** 8 MB  
+**Submitted:** 2026-12-24T19:28:01.054Z  
 
 ```cpp
 class Solution {
@@ -64,13 +64,13 @@ public:
         if (n == 1 || n == 0) {
             return n;
         } else {
-            int c;
+            int c=1;
 
             for (int i = 1; i <= n; i++) {
                 v[i] = 1;
             }
-
-            for (int i = 1; i <= n; i += 2) {
+             c=2;
+            for (int i = c; i <= n; i += 2) {
                 v[i] = 0;
             }
 
@@ -89,7 +89,7 @@ public:
 
             int count = 0;
 
-            for (int i = 1; i < n; i++) {
+            for (int i = 1; i < =n; i++) {
                 if (v[i] == 1) {
                     count++;
                 }
