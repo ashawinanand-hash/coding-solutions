@@ -53,9 +53,9 @@ Return the list of integers denoting the light bulbs that are on in the end, **s
 ## Solution
 
 **Language:** C++  
-**Runtime:** 5 ms (beats 41.36%)  
-**Memory:** 32.9 MB (beats 98.25%)  
-**Submitted:** 2026-12-26T12:33:15.362Z  
+**Runtime:** 1 ms (beats 89.50%)  
+**Memory:** 33 MB (beats 83.81%)  
+**Submitted:** 2026-12-26T12:34:08.761Z  
 
 ```cpp
 class Solution {
@@ -77,7 +77,7 @@ public:
             a.push_back(i);
         }
     }
-    sort(a.begin(),a.end());
+   
     return a; 
     }
 };
