@@ -17,7 +17,7 @@ public:
             a.push_back(i);
         }
     }
-    sort(a.begin(),a.end());
+   
     return a; 
     }
 };
